@@ -1,0 +1,12 @@
+[
+    {"id": 1, "marque": "macbook", "stockage": "256GB", "prix": "400000f"},
+    {"id": 2, "marque": "hp", "stockage": "500GB", "prix": "200000f"},
+    {"id": 3, "marque": "dell", "stockage": "256GB", "prix": "150000f"},
+    {"id": 4, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 5, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 6, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 7, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 8, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 9, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"},
+    {"id": 10, "marque": "lenovo", "stockage": "1000GB", "prix": "300000f"}
+]
